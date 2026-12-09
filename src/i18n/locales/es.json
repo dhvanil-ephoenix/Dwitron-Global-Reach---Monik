@@ -1,0 +1,36 @@
+{
+  "nav": { "home": "Inicio", "about": "Nosotros", "products": "Productos", "quality": "Calidad", "blog": "Blog", "contact": "Contacto" },
+  "header": { "whatsapp": "WhatsApp", "getQuote": "Cotización" },
+  "hero": { "tagline": "Fabricante • Exportador • Proveedor", "subtitle": "Fuerte • Confiable • Global", "description": "Soluciones de suministro industrial y agrícola — sirviendo a mayoristas, contratistas y mercados de exportación en todo el mundo.", "getQuote": "Cotización", "whatsappNow": "WhatsApp Ahora" },
+  "products": {
+    "sectionTitle": "Nuestra Gama de Productos", "sectionSubtitle": "Explore nuestra gama completa de productos de suministro industrial y agrícola.", "viewDetails": "Ver Detalles",
+    "ppRope": { "title": "Cuerda PP", "desc": "Cuerdas de polipropileno virgen, semi-virgen y reprocesado para embalaje, agricultura y uso marino." },
+    "greenNet": { "title": "Red de Sombra", "desc": "Redes de sombra estabilizadas UV para viveros, agricultura y sitios de construcción." },
+    "hdpePipe": { "title": "Tubería HDPE", "desc": "Tuberías de polietileno de alta densidad para irrigación, suministro de agua y sistemas de drenaje." },
+    "mulchingFilm": { "title": "Film de Acolchado", "desc": "Films de acolchado agrícola para control de malezas, retención de humedad y mejora del rendimiento." },
+    "cropCover": { "title": "Cobertura de Cultivos", "desc": "Coberturas de cultivos no tejidas para protección contra heladas, control de plagas y gestión de microclima." },
+    "nonWoven": { "title": "Tela No Tejida", "desc": "Tela PP no tejida para agricultura, embalaje, muebles y uso médico." },
+    
+    "oilsLubricants": { "title": "Aceites y Lubricantes", "desc": "Lubricantes automotrices e industriales para maquinaria, vehículos y operaciones industriales." }
+  },
+  "featured": { "title": "Productos Destacados", "subtitle": "Productos de suministro industrial y agrícola más vendidos — listos para pedidos al por mayor y exportación." },
+  "whyUs": {
+    "title": "¿Por qué elegir Dwitron Global?", "subtitle": "Combinamos experiencia en fabricación con estándares de calidad de exportación.",
+    "quality": { "title": "Garantía de Calidad", "desc": "Controles de calidad rigurosos en cada etapa de producción y despacho." },
+    "bulk": { "title": "Suministro al por Mayor", "desc": "Stock listo y capacidad de suministro de gran volumen para mayoristas y contratistas." },
+    "pricing": { "title": "Precios Competitivos", "desc": "Precios directos de fábrica con cotizaciones transparentes y sin costos ocultos." },
+    "delivery": { "title": "Entrega Puntual", "desc": "Horarios de despacho confiables con seguimiento en tiempo real y soporte logístico." },
+    "export": { "title": "Listo para Exportar", "desc": "Estándares de embalaje internacional y documentación para envíos globales." }
+  },
+  "industries": { "title": "Industrias que Servimos", "subtitle": "De confianza para empresas en sectores clave en India y globalmente.", "agriculture": "Agricultura", "construction": "Construcción", "logistics": "Logística", "manufacturing": "Manufactura" },
+  "testimonials": {
+    "title": "Lo que Dicen Nuestros Clientes", "subtitle": "Escuche a mayoristas y contratistas que confían en Dwitron Global.",
+    "t1": { "text": "Dwitron Global entrega cuerda PP de calidad consistente. Sus precios al por mayor y entrega puntual los hacen nuestro proveedor preferido.", "name": "Rajesh Patel", "role": "Distribuidor Mayorista, Ahmedabad" },
+    "t2": { "text": "Documentación de exportación profesional y embalaje de estándar internacional. Un socio confiable para nuestra cadena de suministro del Medio Oriente.", "name": "Ahmed Al-Rashid", "role": "Comerciante de Importación, Dubái" },
+    "t3": { "text": "Desde redes de sombra hasta film de acolchado — todo llega a tiempo. Su gama de productos cubre todas nuestras necesidades de suministro agrícola.", "name": "Sunil Mehta", "role": "Contratista Agrícola, Rajastán" }
+  },
+  "cta": { "title": "¿Listo para Hacer su Pedido?", "subtitle": "Obtenga precios competitivos al por mayor en productos de suministro industrial y agrícola. Nuestro equipo responde en 24 horas.", "getQuote": "Cotización", "whatsappNow": "WhatsApp Ahora" },
+  "footer": { "tagline": "Fuerte • Confiable • Global — Su socio de confianza para soluciones de suministro industrial y agrícola.", "whatsappUs": "WhatsApp", "products": "Productos", "quickLinks": "Enlaces Rápidos", "contact": "Contacto", "aboutUs": "Nosotros", "qualityPackaging": "Calidad y Embalaje", "copyright": "© {{year}} Dwitron Global. Todos los derechos reservados. | Ahmedabad, Gujarat, India" },
+  "productPage": { "interested": "¿Interesado en este producto?", "interestedSubtitle": "Obtenga precios competitivos y opciones de suministro al por mayor. Contáctenos para una cotización personalizada.", "requestQuote": "Solicitar Cotización", "whatsappNow": "WhatsApp Ahora" },
+  "quoteForm": { "title": "Solicitar Cotización", "subtitle": "Complete sus datos y le responderemos en 24 horas.", "name": "Su Nombre", "phone": "Teléfono", "email": "Email (opcional)", "product": "Seleccionar Producto", "message": "Su Mensaje (opcional)", "submit": "Enviar Consulta", "sending": "Enviando...", "thankYou": "¡Gracias!", "thankYouMsg": "Hemos recibido su consulta. Nuestro equipo se comunicará pronto." }
+}

@@ -1,0 +1,36 @@
+{
+  "nav": { "home": "首页", "about": "关于我们", "products": "产品", "quality": "质量", "blog": "博客", "contact": "联系我们" },
+  "header": { "whatsapp": "WhatsApp", "getQuote": "获取报价" },
+  "hero": { "tagline": "制造商 • 出口商 • 供应商", "subtitle": "坚固 • 可靠 • 全球", "description": "工业和农业供应解决方案 — 为全球批发商、承包商和出口市场提供服务。", "getQuote": "获取报价", "whatsappNow": "WhatsApp 咨询" },
+  "products": {
+    "sectionTitle": "我们的产品系列", "sectionSubtitle": "探索我们全面的工业和农业供应产品系列。", "viewDetails": "查看详情",
+    "ppRope": { "title": "PP绳", "desc": "用于包装、农业和海洋用途的原生、半原生和再加工聚丙烯绳。" },
+    "greenNet": { "title": "遮阳网", "desc": "用于苗圃、农业和建筑工地的UV稳定遮阳网。" },
+    "hdpePipe": { "title": "HDPE管", "desc": "用于灌溉、供水和排水系统的高密度聚乙烯管。" },
+    "mulchingFilm": { "title": "地膜", "desc": "用于杂草控制、保湿和增产的农业地膜。" },
+    "cropCover": { "title": "作物覆盖", "desc": "用于防冻、害虫防治和微气候管理的无纺布作物覆盖。" },
+    "nonWoven": { "title": "无纺布", "desc": "用于农业、包装、家具和医疗的PP无纺布。" },
+    
+    "oilsLubricants": { "title": "油品和润滑剂", "desc": "用于机械、车辆和工业运营的汽车和工业润滑剂。" }
+  },
+  "featured": { "title": "精选产品", "subtitle": "最畅销的工业和农业供应产品 — 可批量订购和出口。" },
+  "whyUs": {
+    "title": "为什么选择Dwitron Global？", "subtitle": "我们将制造专业知识与出口级质量标准相结合。",
+    "quality": { "title": "质量保证", "desc": "生产和发货各阶段的严格质量检查。" },
+    "bulk": { "title": "批量供应", "desc": "为批发商和承包商提供现货和大批量供应能力。" },
+    "pricing": { "title": "有竞争力的价格", "desc": "工厂直接定价，报价透明，无隐藏费用。" },
+    "delivery": { "title": "准时交货", "desc": "可靠的发货计划，实时跟踪和物流支持。" },
+    "export": { "title": "出口就绪", "desc": "国际包装标准和全球发货文件。" }
+  },
+  "industries": { "title": "我们服务的行业", "subtitle": "受到印度和全球关键行业企业的信赖。", "agriculture": "农业", "construction": "建筑", "logistics": "物流", "manufacturing": "制造业" },
+  "testimonials": {
+    "title": "客户评价", "subtitle": "听听信赖Dwitron Global的批发商和承包商怎么说。",
+    "t1": { "text": "Dwitron Global提供品质稳定的PP绳。他们的批发价格和准时交货使他们成为我们首选的供应商。", "name": "Rajesh Patel", "role": "批发分销商，艾哈迈达巴德" },
+    "t2": { "text": "专业的出口文件和国际标准包装。中东供应链的可靠合作伙伴。", "name": "Ahmed Al-Rashid", "role": "进口贸易商，迪拜" },
+    "t3": { "text": "从遮阳网到地膜——一切按时到达。他们的产品系列满足了我们所有的农业供应需求。", "name": "Sunil Mehta", "role": "农业承包商，拉贾斯坦" }
+  },
+  "cta": { "title": "准备下单了吗？", "subtitle": "获取工业和农业供应产品的有竞争力的批发价格。我们的团队在24小时内回复。", "getQuote": "获取报价", "whatsappNow": "WhatsApp 咨询" },
+  "footer": { "tagline": "坚固 • 可靠 • 全球 — 您值得信赖的工业和农业供应解决方案合作伙伴。", "whatsappUs": "WhatsApp", "products": "产品", "quickLinks": "快速链接", "contact": "联系我们", "aboutUs": "关于我们", "qualityPackaging": "质量与包装", "copyright": "© {{year}} Dwitron Global. 保留所有权利。| 艾哈迈达巴德，古吉拉特，印度" },
+  "productPage": { "interested": "对此产品感兴趣？", "interestedSubtitle": "获取有竞争力的价格和批量供应选项。联系我们获取定制报价。", "requestQuote": "申请报价", "whatsappNow": "WhatsApp 咨询" },
+  "quoteForm": { "title": "申请报价", "subtitle": "填写您的信息，我们将在24小时内与您联系。", "name": "您的姓名", "phone": "电话号码", "email": "邮箱（可选）", "product": "选择产品", "message": "您的留言（可选）", "submit": "提交询价", "sending": "发送中...", "thankYou": "谢谢！", "thankYouMsg": "我们已收到您的询价。我们的团队将尽快与您联系。" }
+}

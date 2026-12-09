@@ -1,0 +1,36 @@
+{
+  "nav": { "home": "홈", "about": "회사 소개", "products": "제품", "quality": "품질", "blog": "블로그", "contact": "문의" },
+  "header": { "whatsapp": "WhatsApp", "getQuote": "견적 요청" },
+  "hero": { "tagline": "제조업체 • 수출업체 • 공급업체", "subtitle": "강력 • 신뢰 • 글로벌", "description": "산업 및 농업 공급 솔루션 — 전 세계 도매업체, 계약자 및 수출 시장에 서비스를 제공합니다.", "getQuote": "견적 요청", "whatsappNow": "WhatsApp 문의" },
+  "products": {
+    "sectionTitle": "제품 라인업", "sectionSubtitle": "산업 및 농업 공급 제품의 포괄적인 라인업을 살펴보세요.", "viewDetails": "상세 보기",
+    "ppRope": { "title": "PP 로프", "desc": "포장, 농업 및 해양 용도를 위한 버진, 세미버진 및 재가공 폴리프로필렌 로프." },
+    "greenNet": { "title": "차광망", "desc": "묘목장, 농업 및 건설 현장을 위한 UV 안정화 차광망." },
+    "hdpePipe": { "title": "HDPE 파이프", "desc": "관개, 급수 및 배수 시스템을 위한 고밀도 폴리에틸렌 파이프." },
+    "mulchingFilm": { "title": "멀칭 필름", "desc": "잡초 제어, 수분 유지 및 수확량 향상을 위한 농업용 멀칭 필름." },
+    "cropCover": { "title": "작물 커버", "desc": "서리 보호, 해충 방제 및 미기후 관리를 위한 부직포 작물 커버." },
+    "nonWoven": { "title": "부직포", "desc": "농업, 포장, 가구 및 의료용 PP 부직포." },
+    
+    "oilsLubricants": { "title": "오일 및 윤활유", "desc": "기계, 차량 및 산업 운영을 위한 자동차 및 산업용 윤활유." }
+  },
+  "featured": { "title": "추천 제품", "subtitle": "가장 많이 팔리는 산업 및 농업 공급 제품 — 대량 주문 및 수출 준비 완료." },
+  "whyUs": {
+    "title": "Dwitron Global을 선택하는 이유", "subtitle": "제조 전문성과 수출 등급 품질 표준을 결합합니다.",
+    "quality": { "title": "품질 보증", "desc": "생산 및 발송의 모든 단계에서 엄격한 품질 검사." },
+    "bulk": { "title": "대량 공급", "desc": "도매업체 및 계약자를 위한 재고 및 대량 공급 능력." },
+    "pricing": { "title": "경쟁력 있는 가격", "desc": "투명한 견적과 숨겨진 비용 없는 공장 직접 가격." },
+    "delivery": { "title": "정시 배송", "desc": "실시간 추적 및 물류 지원을 갖춘 신뢰할 수 있는 발송 일정." },
+    "export": { "title": "수출 준비", "desc": "글로벌 발송을 위한 국제 포장 표준 및 문서." }
+  },
+  "industries": { "title": "서비스 산업", "subtitle": "인도 및 전 세계 주요 분야의 기업들이 신뢰합니다.", "agriculture": "농업", "construction": "건설", "logistics": "물류", "manufacturing": "제조" },
+  "testimonials": {
+    "title": "고객 후기", "subtitle": "Dwitron Global을 신뢰하는 도매업체 및 계약자의 의견을 들어보세요.",
+    "t1": { "text": "Dwitron Global은 일관된 품질의 PP 로프를 제공합니다. 도매 가격과 정시 배송이 우리의 선호 공급업체인 이유입니다.", "name": "Rajesh Patel", "role": "도매 유통업자, 아마다바드" },
+    "t2": { "text": "전문적인 수출 문서와 국제 표준 포장. 중동 공급망을 위한 신뢰할 수 있는 파트너입니다.", "name": "Ahmed Al-Rashid", "role": "수입 무역상, 두바이" },
+    "t3": { "text": "차광망에서 멀칭 필름까지 — 모든 것이 일정대로 도착합니다. 제품 라인업이 모든 농업 공급 요구를 충족합니다.", "name": "Sunil Mehta", "role": "농업 계약자, 라자스탄" }
+  },
+  "cta": { "title": "주문할 준비가 되셨나요?", "subtitle": "산업 및 농업 공급 제품에 대한 경쟁력 있는 도매 가격을 받으세요. 24시간 이내에 응답합니다.", "getQuote": "견적 요청", "whatsappNow": "WhatsApp 문의" },
+  "footer": { "tagline": "강력 • 신뢰 • 글로벌 — 산업 및 농업 공급 솔루션의 신뢰할 수 있는 파트너.", "whatsappUs": "WhatsApp", "products": "제품", "quickLinks": "빠른 링크", "contact": "문의", "aboutUs": "회사 소개", "qualityPackaging": "품질 및 포장", "copyright": "© {{year}} Dwitron Global. 모든 권리 보유. | 아마다바드, 구자라트, 인도" },
+  "productPage": { "interested": "이 제품에 관심이 있으신가요?", "interestedSubtitle": "경쟁력 있는 가격과 대량 공급 옵션을 받으세요. 맞춤 견적을 위해 문의하세요.", "requestQuote": "견적 요청", "whatsappNow": "WhatsApp 문의" },
+  "quoteForm": { "title": "견적 요청", "subtitle": "정보를 입력하시면 24시간 이내에 연락드리겠습니다.", "name": "이름", "phone": "전화번호", "email": "이메일 (선택)", "product": "제품 선택", "message": "메시지 (선택)", "submit": "문의 보내기", "sending": "보내는 중...", "thankYou": "감사합니다!", "thankYouMsg": "문의를 받았습니다. 곧 연락드리겠습니다." }
+}

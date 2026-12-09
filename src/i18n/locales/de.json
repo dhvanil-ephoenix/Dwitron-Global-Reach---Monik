@@ -1,0 +1,36 @@
+{
+  "nav": { "home": "Startseite", "about": "Über uns", "products": "Produkte", "quality": "Qualität", "blog": "Blog", "contact": "Kontakt" },
+  "header": { "whatsapp": "WhatsApp", "getQuote": "Angebot" },
+  "hero": { "tagline": "Hersteller • Exporteur • Lieferant", "subtitle": "Stark • Zuverlässig • Global", "description": "Industrie- und Agrarlösungen — für Großhändler, Auftragnehmer und Exportmärkte weltweit.", "getQuote": "Angebot", "whatsappNow": "WhatsApp Jetzt" },
+  "products": {
+    "sectionTitle": "Unser Produktsortiment", "sectionSubtitle": "Entdecken Sie unser umfassendes Sortiment an Industrie- und Agrarprodukten.", "viewDetails": "Details Ansehen",
+    "ppRope": { "title": "PP-Seil", "desc": "Virgin, Semi-Virgin und wiederaufbereitete Polypropylenseile für Verpackung, Landwirtschaft und maritimen Einsatz." },
+    "greenNet": { "title": "Schattennetz", "desc": "UV-stabilisierte Schattennetze für Baumschulen, Landwirtschaft und Baustellen." },
+    "hdpePipe": { "title": "HDPE-Rohr", "desc": "Hochdichte Polyethylenrohre für Bewässerung, Wasserversorgung und Entwässerungssysteme." },
+    "mulchingFilm": { "title": "Mulchfolie", "desc": "Landwirtschaftliche Mulchfolien zur Unkrautbekämpfung, Feuchtigkeitserhaltung und Ertragssteigerung." },
+    "cropCover": { "title": "Kulturvlies", "desc": "Vlies-Kulturabdeckungen für Frostschutz, Schädlingsbekämpfung und Mikroklimamanagement." },
+    "nonWoven": { "title": "Vliesstoff", "desc": "PP-Vliesstoff für Landwirtschaft, Verpackung, Möbel und medizinische Anwendungen." },
+    
+    "oilsLubricants": { "title": "Öle & Schmierstoffe", "desc": "Automobil- und Industrieschmierstoffe für Maschinen, Fahrzeuge und industrielle Abläufe." }
+  },
+  "featured": { "title": "Ausgewählte Produkte", "subtitle": "Meistverkaufte Industrie- und Agrarprodukte — bereit für Großbestellungen und Export." },
+  "whyUs": {
+    "title": "Warum Dwitron Global?", "subtitle": "Wir vereinen Fertigungsexpertise mit Exportqualitätsstandards.",
+    "quality": { "title": "Qualitätssicherung", "desc": "Strenge Qualitätskontrollen in jeder Produktions- und Versandstufe." },
+    "bulk": { "title": "Großhandelsversorgung", "desc": "Lagerbestand und Großmengenkapazität für Großhändler und Auftragnehmer." },
+    "pricing": { "title": "Wettbewerbsfähige Preise", "desc": "Fabrikdirekte Preise mit transparenten Angeboten ohne versteckte Kosten." },
+    "delivery": { "title": "Pünktliche Lieferung", "desc": "Zuverlässige Versandpläne mit Echtzeit-Tracking und Logistikunterstützung." },
+    "export": { "title": "Exportbereit", "desc": "Internationale Verpackungsstandards und Dokumentation für weltweite Sendungen." }
+  },
+  "industries": { "title": "Branchen, die wir bedienen", "subtitle": "Vertraut von Unternehmen in Schlüsselsektoren in Indien und weltweit.", "agriculture": "Landwirtschaft", "construction": "Bauwesen", "logistics": "Logistik", "manufacturing": "Fertigung" },
+  "testimonials": {
+    "title": "Was unsere Kunden sagen", "subtitle": "Hören Sie von Großhändlern und Auftragnehmern, die Dwitron Global vertrauen.",
+    "t1": { "text": "Dwitron Global liefert PP-Seil in konstanter Qualität. Ihre Großhandelspreise und pünktliche Lieferung machen sie zu unserem bevorzugten Lieferanten.", "name": "Rajesh Patel", "role": "Großhändler, Ahmedabad" },
+    "t2": { "text": "Professionelle Exportdokumentation und Verpackung nach internationalem Standard. Ein zuverlässiger Partner für unsere Lieferkette im Nahen Osten.", "name": "Ahmed Al-Rashid", "role": "Importhandelspartner, Dubai" },
+    "t3": { "text": "Von Schattennetzen bis Mulchfolie — alles kommt pünktlich an. Ihr Produktsortiment deckt alle unsere landwirtschaftlichen Versorgungsbedürfnisse ab.", "name": "Sunil Mehta", "role": "Landwirtschaftlicher Auftragnehmer, Rajasthan" }
+  },
+  "cta": { "title": "Bereit für Ihre Bestellung?", "subtitle": "Erhalten Sie wettbewerbsfähige Großhandelspreise für Industrie- und Agrarprodukte. Unser Team antwortet innerhalb von 24 Stunden.", "getQuote": "Angebot", "whatsappNow": "WhatsApp Jetzt" },
+  "footer": { "tagline": "Stark • Zuverlässig • Global — Ihr vertrauenswürdiger Partner für Industrie- und Agrarlösungen.", "whatsappUs": "WhatsApp", "products": "Produkte", "quickLinks": "Schnelllinks", "contact": "Kontakt", "aboutUs": "Über uns", "qualityPackaging": "Qualität & Verpackung", "copyright": "© {{year}} Dwitron Global. Alle Rechte vorbehalten. | Ahmedabad, Gujarat, Indien" },
+  "productPage": { "interested": "Interessiert an diesem Produkt?", "interestedSubtitle": "Erhalten Sie wettbewerbsfähige Preise und Großhandelsoptionen. Kontaktieren Sie uns für ein individuelles Angebot.", "requestQuote": "Angebot Anfordern", "whatsappNow": "WhatsApp Jetzt" },
+  "quoteForm": { "title": "Angebot Anfordern", "subtitle": "Füllen Sie Ihre Daten aus und wir melden uns innerhalb von 24 Stunden.", "name": "Ihr Name", "phone": "Telefonnummer", "email": "E-Mail (optional)", "product": "Produkt Auswählen", "message": "Ihre Nachricht (optional)", "submit": "Anfrage Senden", "sending": "Wird gesendet...", "thankYou": "Vielen Dank!", "thankYouMsg": "Wir haben Ihre Anfrage erhalten. Unser Team wird sich in Kürze bei Ihnen melden." }
+}

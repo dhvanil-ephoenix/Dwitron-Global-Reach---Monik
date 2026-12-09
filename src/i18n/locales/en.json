@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "applications": "Applications",
+    "gallery": "Gallery",
+    "quality": "Quality",
+    "infrastructure": "Infrastructure",
+    "export": "Export",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "header": {
+    "whatsapp": "WhatsApp",
+    "getQuote": "Get Quote"
+  },
+  "hero": {
+    "tagline": "Manufacturer • Exporter • Supplier",
+    "subtitle": "Strong • Reliable • Global",
+    "description": "Premium PP Rope, HDPE Rope & Green Shade Net — manufactured in India, exported worldwide.",
+    "getQuote": "Request Quote",
+    "whatsappNow": "WhatsApp Now",
+    "viewProduct": "View Product"
+  },
+  "products": {
+    "sectionTitle": "Our Core Product Range",
+    "sectionSubtitle": "Three flagship product categories — premium quality, bulk supply and export-ready.",
+    "viewDetails": "View Details",
+    "ppRope": { "title": "PP Rope", "desc": "Premium polypropylene rope in virgin, semi-virgin & reprocessed grades — 2mm to 32mm, UV-stabilised, ideal for packaging, agriculture, marine and industrial use." },
+    "hdpeRope": { "title": "HDPE Rope", "desc": "High-density polyethylene rope built for marine, fishing, industrial rigging and cargo lashing — superior strength, abrasion resistance and UV stability." },
+    "greenNet": { "title": "Green Shade Net", "desc": "UV-stabilised green shade nets in 50%, 75% and 90% shade ratings — perfect for nurseries, agriculture, parking, poultry, dairy and construction screening." }
+  },
+  "featured": {
+    "title": "Featured Products",
+    "subtitle": "Best-selling industrial supply products — ready for bulk orders and global export."
+  },
+  "whyUs": {
+    "title": "Why Choose Dwitron Global?",
+    "subtitle": "Manufacturer-to-export grade quality with full B2B support.",
+    "quality": { "title": "Quality Assurance", "desc": "Rigorous quality checks at every stage of production and dispatch." },
+    "bulk": { "title": "Bulk Supply", "desc": "Ready stock and large-volume supply capacity for wholesalers and contractors." },
+    "pricing": { "title": "Competitive Pricing", "desc": "Factory-direct pricing with transparent quotations and no hidden costs." },
+    "delivery": { "title": "On-Time Delivery", "desc": "Reliable dispatch schedules with real-time tracking and logistics support." },
+    "export": { "title": "Export-Ready", "desc": "International packaging standards and documentation for global shipments." }
+  },
+  "industries": {
+    "title": "Industries We Serve",
+    "subtitle": "Trusted by businesses across key sectors in India and globally.",
+    "agriculture": "Agriculture",
+    "construction": "Construction",
+    "logistics": "Logistics",
+    "manufacturing": "Manufacturing"
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Hear from wholesalers, contractors and importers who trust Dwitron Global.",
+    "t1": { "text": "Dwitron Global delivers consistent quality PP rope. Their bulk pricing and on-time delivery make them our preferred supplier.", "name": "Rajesh Patel", "role": "Wholesale Distributor, Ahmedabad" },
+    "t2": { "text": "Professional export documentation and international-standard packaging. A reliable partner for our Middle East supply chain.", "name": "Ahmed Al-Rashid", "role": "Import Trader, Dubai" },
+    "t3": { "text": "From PP rope to green shade nets — everything arrives on schedule. Their export quality is unmatched.", "name": "Sunil Mehta", "role": "Agricultural Contractor, Rajasthan" }
+  },
+  "cta": {
+    "title": "Ready to Place Your Order?",
+    "subtitle": "Get competitive bulk pricing on PP Rope, HDPE Rope and Green Shade Net. Our team responds within 24 hours.",
+    "getQuote": "Request Quote",
+    "whatsappNow": "WhatsApp Now"
+  },
+  "footer": {
+    "tagline": "Strong • Reliable • Global — manufacturer & exporter of premium PP Rope, HDPE Rope and Green Shade Net from Ahmedabad, India.",
+    "whatsappUs": "WhatsApp Us",
+    "products": "Products",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "aboutUs": "About Us",
+    "qualityPackaging": "Quality & Packaging",
+    "copyright": "© {{year}} Dwitron Global. All rights reserved. | Ahmedabad, Gujarat, India"
+  },
+  "productPage": {
+    "interested": "Interested in This Product?",
+    "interestedSubtitle": "Get competitive pricing and bulk supply options. Contact us for a custom quote.",
+    "requestQuote": "Request a Quote",
+    "whatsappNow": "WhatsApp Now"
+  },
+  "quoteForm": {
+    "title": "Request a Quote",
+    "subtitle": "Fill in your details and we'll get back to you within 24 hours.",
+    "name": "Your Name",
+    "phone": "Phone Number",
+    "email": "Email (optional)",
+    "product": "Select Product",
+    "message": "Your Message (optional)",
+    "submit": "Submit Enquiry",
+    "sending": "Sending...",
+    "thankYou": "Thank You!",
+    "thankYouMsg": "We've received your enquiry. Our team will contact you shortly."
+  }
+}

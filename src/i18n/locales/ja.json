@@ -1,0 +1,36 @@
+{
+  "nav": { "home": "ホーム", "about": "会社概要", "products": "製品", "quality": "品質", "blog": "ブログ", "contact": "お問い合わせ" },
+  "header": { "whatsapp": "WhatsApp", "getQuote": "見積もり" },
+  "hero": { "tagline": "メーカー • 輸出業者 • サプライヤー", "subtitle": "強靭 • 信頼 • グローバル", "description": "産業・農業供給ソリューション — 卸売業者、請負業者、輸出市場に世界中でサービスを提供。", "getQuote": "見積もり", "whatsappNow": "WhatsAppで問合せ" },
+  "products": {
+    "sectionTitle": "製品ラインナップ", "sectionSubtitle": "産業・農業供給製品の包括的なラインナップをご覧ください。", "viewDetails": "詳細を見る",
+    "ppRope": { "title": "PPロープ", "desc": "包装、農業、海洋用途向けのバージン、セミバージン、リプロセスポリプロピレンロープ。" },
+    "greenNet": { "title": "遮光ネット", "desc": "苗床、農業、建設現場向けのUV安定遮光ネット。" },
+    "hdpePipe": { "title": "HDPEパイプ", "desc": "灌漑、給水、排水システム向けの高密度ポリエチレンパイプ。" },
+    "mulchingFilm": { "title": "マルチフィルム", "desc": "雑草抑制、保湿、収量向上のための農業用マルチフィルム。" },
+    "cropCover": { "title": "作物カバー", "desc": "霜保護、害虫防除、微気候管理のための不織布作物カバー。" },
+    "nonWoven": { "title": "不織布", "desc": "農業、包装、家具、医療用途向けのPP不織布。" },
+    
+    "oilsLubricants": { "title": "オイル＆潤滑剤", "desc": "機械、車両、産業運用向けの自動車・産業用潤滑剤。" }
+  },
+  "featured": { "title": "注目製品", "subtitle": "最も売れている産業・農業供給製品 — 大量注文と輸出に対応。" },
+  "whyUs": {
+    "title": "Dwitron Globalを選ぶ理由", "subtitle": "製造の専門知識と輸出品質基準を組み合わせています。",
+    "quality": { "title": "品質保証", "desc": "生産・出荷の各段階での厳格な品質チェック。" },
+    "bulk": { "title": "大量供給", "desc": "卸売業者と請負業者向けの在庫と大量供給能力。" },
+    "pricing": { "title": "競争力のある価格", "desc": "透明な見積もりと隠れたコストのない工場直販価格。" },
+    "delivery": { "title": "定時配送", "desc": "リアルタイム追跡とロジスティクスサポート付きの信頼性の高い出荷スケジュール。" },
+    "export": { "title": "輸出対応", "desc": "グローバル出荷向けの国際包装基準と書類。" }
+  },
+  "industries": { "title": "サービス提供業界", "subtitle": "インドおよび世界の主要セクターの企業から信頼されています。", "agriculture": "農業", "construction": "建設", "logistics": "物流", "manufacturing": "製造" },
+  "testimonials": {
+    "title": "お客様の声", "subtitle": "Dwitron Globalを信頼する卸売業者と請負業者からの声。",
+    "t1": { "text": "Dwitron Globalは一貫した品質のPPロープを提供しています。卸売価格と定時配送が、当社の優先サプライヤーである理由です。", "name": "Rajesh Patel", "role": "卸売ディストリビューター、アーメダバード" },
+    "t2": { "text": "プロフェッショナルな輸出書類と国際基準の包装。中東サプライチェーンの信頼できるパートナーです。", "name": "Ahmed Al-Rashid", "role": "輸入トレーダー、ドバイ" },
+    "t3": { "text": "遮光ネットからマルチフィルムまで、すべてが予定通りに届きます。製品ラインナップが農業供給のすべてのニーズをカバーしています。", "name": "Sunil Mehta", "role": "農業請負業者、ラジャスタン" }
+  },
+  "cta": { "title": "ご注文の準備はできましたか？", "subtitle": "産業・農業供給製品の競争力のある卸売価格を取得。当チームは24時間以内に回答します。", "getQuote": "見積もり", "whatsappNow": "WhatsAppで問合せ" },
+  "footer": { "tagline": "強靭 • 信頼 • グローバル — 産業・農業供給ソリューションの信頼できるパートナー。", "whatsappUs": "WhatsApp", "products": "製品", "quickLinks": "クイックリンク", "contact": "お問い合わせ", "aboutUs": "会社概要", "qualityPackaging": "品質と包装", "copyright": "© {{year}} Dwitron Global. 全著作権所有。| アーメダバード、グジャラート、インド" },
+  "productPage": { "interested": "この製品に興味がありますか？", "interestedSubtitle": "競争力のある価格と大量供給オプションを取得。カスタム見積もりについてお問い合わせください。", "requestQuote": "見積もり依頼", "whatsappNow": "WhatsAppで問合せ" },
+  "quoteForm": { "title": "見積もり依頼", "subtitle": "詳細をご記入いただければ、24時間以内にご連絡いたします。", "name": "お名前", "phone": "電話番号", "email": "メール（任意）", "product": "製品を選択", "message": "メッセージ（任意）", "submit": "お問い合わせ送信", "sending": "送信中...", "thankYou": "ありがとうございます！", "thankYouMsg": "お問い合わせを受け付けました。チームからまもなくご連絡いたします。" }
+}

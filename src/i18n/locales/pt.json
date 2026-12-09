@@ -1,0 +1,36 @@
+{
+  "nav": { "home": "Início", "about": "Sobre", "products": "Produtos", "quality": "Qualidade", "blog": "Blog", "contact": "Contato" },
+  "header": { "whatsapp": "WhatsApp", "getQuote": "Orçamento" },
+  "hero": { "tagline": "Fabricante • Exportador • Fornecedor", "subtitle": "Forte • Confiável • Global", "description": "Soluções de fornecimento industrial e agrícola — atendendo atacadistas, empreiteiros e mercados de exportação em todo o mundo.", "getQuote": "Orçamento", "whatsappNow": "WhatsApp Agora" },
+  "products": {
+    "sectionTitle": "Nossa Linha de Produtos", "sectionSubtitle": "Explore nossa linha completa de produtos de fornecimento industrial e agrícola.", "viewDetails": "Ver Detalhes",
+    "ppRope": { "title": "Corda PP", "desc": "Cordas de polipropileno virgem, semi-virgem e reprocessado para embalagem, agricultura e uso marítimo." },
+    "greenNet": { "title": "Rede de Sombra", "desc": "Redes de sombra estabilizadas UV para viveiros, agricultura e canteiros de obras." },
+    "hdpePipe": { "title": "Tubo PEAD", "desc": "Tubos de polietileno de alta densidade para irrigação, abastecimento de água e sistemas de drenagem." },
+    "mulchingFilm": { "title": "Filme de Mulching", "desc": "Filmes de mulching agrícola para controle de ervas daninhas, retenção de umidade e melhoria da produtividade." },
+    "cropCover": { "title": "Cobertura de Cultivo", "desc": "Coberturas de cultivo não tecidas para proteção contra geadas, controle de pragas e gestão de microclima." },
+    "nonWoven": { "title": "Tecido Não Tecido", "desc": "Tecido PP não tecido para agricultura, embalagem, móveis e uso médico." },
+    
+    "oilsLubricants": { "title": "Óleos e Lubrificantes", "desc": "Lubrificantes automotivos e industriais para máquinas, veículos e operações industriais." }
+  },
+  "featured": { "title": "Produtos em Destaque", "subtitle": "Produtos de fornecimento industrial e agrícola mais vendidos — prontos para pedidos em atacado e exportação." },
+  "whyUs": {
+    "title": "Por que Escolher a Dwitron Global?", "subtitle": "Combinamos expertise de fabricação com padrões de qualidade de exportação.",
+    "quality": { "title": "Garantia de Qualidade", "desc": "Verificações de qualidade rigorosas em cada etapa de produção e despacho." },
+    "bulk": { "title": "Fornecimento em Atacado", "desc": "Estoque pronto e capacidade de fornecimento em grande volume para atacadistas e empreiteiros." },
+    "pricing": { "title": "Preços Competitivos", "desc": "Preços diretos de fábrica com cotações transparentes e sem custos ocultos." },
+    "delivery": { "title": "Entrega Pontual", "desc": "Cronogramas de despacho confiáveis com rastreamento em tempo real e suporte logístico." },
+    "export": { "title": "Pronto para Exportação", "desc": "Padrões de embalagem internacional e documentação para envios globais." }
+  },
+  "industries": { "title": "Indústrias que Atendemos", "subtitle": "Confiável por empresas em setores-chave na Índia e globalmente.", "agriculture": "Agricultura", "construction": "Construção", "logistics": "Logística", "manufacturing": "Manufatura" },
+  "testimonials": {
+    "title": "O que Nossos Clientes Dizem", "subtitle": "Ouça atacadistas e empreiteiros que confiam na Dwitron Global.",
+    "t1": { "text": "A Dwitron Global entrega corda PP de qualidade consistente. Seus preços de atacado e entrega pontual os tornam nosso fornecedor preferido.", "name": "Rajesh Patel", "role": "Distribuidor Atacadista, Ahmedabad" },
+    "t2": { "text": "Documentação de exportação profissional e embalagem de padrão internacional. Um parceiro confiável para nossa cadeia de suprimentos do Oriente Médio.", "name": "Ahmed Al-Rashid", "role": "Comerciante de Importação, Dubai" },
+    "t3": { "text": "De redes de sombra a filme de mulching — tudo chega no prazo. Sua linha de produtos cobre todas as nossas necessidades de fornecimento agrícola.", "name": "Sunil Mehta", "role": "Empreiteiro Agrícola, Rajastão" }
+  },
+  "cta": { "title": "Pronto para Fazer seu Pedido?", "subtitle": "Obtenha preços competitivos de atacado em produtos de fornecimento industrial e agrícola. Nossa equipe responde em 24 horas.", "getQuote": "Orçamento", "whatsappNow": "WhatsApp Agora" },
+  "footer": { "tagline": "Forte • Confiável • Global — Seu parceiro confiável para soluções de fornecimento industrial e agrícola.", "whatsappUs": "WhatsApp", "products": "Produtos", "quickLinks": "Links Rápidos", "contact": "Contato", "aboutUs": "Sobre", "qualityPackaging": "Qualidade e Embalagem", "copyright": "© {{year}} Dwitron Global. Todos os direitos reservados. | Ahmedabad, Gujarat, Índia" },
+  "productPage": { "interested": "Interessado neste produto?", "interestedSubtitle": "Obtenha preços competitivos e opções de fornecimento em atacado. Entre em contato para um orçamento personalizado.", "requestQuote": "Solicitar Orçamento", "whatsappNow": "WhatsApp Agora" },
+  "quoteForm": { "title": "Solicitar Orçamento", "subtitle": "Preencha seus dados e retornaremos em 24 horas.", "name": "Seu Nome", "phone": "Telefone", "email": "Email (opcional)", "product": "Selecionar Produto", "message": "Sua Mensagem (opcional)", "submit": "Enviar Consulta", "sending": "Enviando...", "thankYou": "Obrigado!", "thankYouMsg": "Recebemos sua consulta. Nossa equipe entrará em contato em breve." }
+}

@@ -1,0 +1,36 @@
+{
+  "nav": { "home": "Accueil", "about": "À propos", "products": "Produits", "quality": "Qualité", "blog": "Blog", "contact": "Contact" },
+  "header": { "whatsapp": "WhatsApp", "getQuote": "Devis" },
+  "hero": { "tagline": "Fabricant • Exportateur • Fournisseur", "subtitle": "Fort • Fiable • Mondial", "description": "Solutions d'approvisionnement industriel et agricole — au service des grossistes, entrepreneurs et marchés d'exportation dans le monde entier.", "getQuote": "Devis", "whatsappNow": "WhatsApp" },
+  "products": {
+    "sectionTitle": "Notre Gamme de Produits", "sectionSubtitle": "Découvrez notre gamme complète de produits d'approvisionnement industriel et agricole.", "viewDetails": "Voir Détails",
+    "ppRope": { "title": "Corde PP", "desc": "Cordes en polypropylène vierge, semi-vierge et retraité pour l'emballage, l'agriculture et l'usage maritime." },
+    "greenNet": { "title": "Filet d'Ombrage", "desc": "Filets d'ombrage stabilisés UV pour pépinières, agriculture et chantiers de construction." },
+    "hdpePipe": { "title": "Tuyau PEHD", "desc": "Tuyaux en polyéthylène haute densité pour l'irrigation, l'approvisionnement en eau et les systèmes de drainage." },
+    "mulchingFilm": { "title": "Film de Paillage", "desc": "Films de paillage agricole pour le contrôle des mauvaises herbes, la rétention d'humidité et l'amélioration du rendement." },
+    "cropCover": { "title": "Couverture de Culture", "desc": "Couvertures de culture non tissées pour la protection contre le gel, le contrôle des ravageurs et la gestion du microclimat." },
+    "nonWoven": { "title": "Tissu Non Tissé", "desc": "Tissu PP non tissé pour l'agriculture, l'emballage, le mobilier et l'usage médical." },
+    
+    "oilsLubricants": { "title": "Huiles et Lubrifiants", "desc": "Lubrifiants automobiles et industriels pour machines, véhicules et opérations industrielles." }
+  },
+  "featured": { "title": "Produits Vedettes", "subtitle": "Produits d'approvisionnement industriel et agricole les plus vendus — prêts pour les commandes en gros et l'exportation." },
+  "whyUs": {
+    "title": "Pourquoi Choisir Dwitron Global?", "subtitle": "Nous combinons l'expertise de fabrication avec des normes de qualité d'exportation.",
+    "quality": { "title": "Assurance Qualité", "desc": "Contrôles de qualité rigoureux à chaque étape de la production et de l'expédition." },
+    "bulk": { "title": "Approvisionnement en Gros", "desc": "Stock disponible et capacité d'approvisionnement en grande quantité pour grossistes et entrepreneurs." },
+    "pricing": { "title": "Prix Compétitifs", "desc": "Prix directs d'usine avec devis transparents et sans frais cachés." },
+    "delivery": { "title": "Livraison Ponctuelle", "desc": "Calendriers d'expédition fiables avec suivi en temps réel et support logistique." },
+    "export": { "title": "Prêt à l'Export", "desc": "Normes d'emballage internationales et documentation pour les expéditions mondiales." }
+  },
+  "industries": { "title": "Industries que Nous Servons", "subtitle": "Fait confiance par les entreprises des secteurs clés en Inde et dans le monde.", "agriculture": "Agriculture", "construction": "Construction", "logistics": "Logistique", "manufacturing": "Manufacture" },
+  "testimonials": {
+    "title": "Ce que Disent Nos Clients", "subtitle": "Écoutez les grossistes et entrepreneurs qui font confiance à Dwitron Global.",
+    "t1": { "text": "Dwitron Global livre une corde PP de qualité constante. Leurs prix en gros et leur livraison ponctuelle en font notre fournisseur préféré.", "name": "Rajesh Patel", "role": "Distributeur Grossiste, Ahmedabad" },
+    "t2": { "text": "Documentation d'exportation professionnelle et emballage aux normes internationales. Un partenaire fiable pour notre chaîne d'approvisionnement au Moyen-Orient.", "name": "Ahmed Al-Rashid", "role": "Négociant Import, Dubaï" },
+    "t3": { "text": "Des filets d'ombrage aux films de paillage — tout arrive à temps. Leur gamme de produits couvre tous nos besoins en approvisionnement agricole.", "name": "Sunil Mehta", "role": "Entrepreneur Agricole, Rajasthan" }
+  },
+  "cta": { "title": "Prêt à Passer Votre Commande?", "subtitle": "Obtenez des prix compétitifs en gros sur les produits d'approvisionnement industriel et agricole. Notre équipe répond sous 24 heures.", "getQuote": "Devis", "whatsappNow": "WhatsApp" },
+  "footer": { "tagline": "Fort • Fiable • Mondial — Votre partenaire de confiance pour les solutions d'approvisionnement industriel et agricole.", "whatsappUs": "WhatsApp", "products": "Produits", "quickLinks": "Liens Rapides", "contact": "Contact", "aboutUs": "À propos", "qualityPackaging": "Qualité et Emballage", "copyright": "© {{year}} Dwitron Global. Tous droits réservés. | Ahmedabad, Gujarat, Inde" },
+  "productPage": { "interested": "Intéressé par ce produit?", "interestedSubtitle": "Obtenez des prix compétitifs et des options d'approvisionnement en gros. Contactez-nous pour un devis personnalisé.", "requestQuote": "Demander un Devis", "whatsappNow": "WhatsApp" },
+  "quoteForm": { "title": "Demander un Devis", "subtitle": "Remplissez vos coordonnées et nous vous répondrons sous 24 heures.", "name": "Votre Nom", "phone": "Téléphone", "email": "Email (optionnel)", "product": "Sélectionner Produit", "message": "Votre Message (optionnel)", "submit": "Envoyer la Demande", "sending": "Envoi en cours...", "thankYou": "Merci!", "thankYouMsg": "Nous avons reçu votre demande. Notre équipe vous contactera bientôt." }
+}
